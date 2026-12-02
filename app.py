@@ -1,4 +1,4 @@
-from pathlib import Path
+-from pathlib import Path
 
 import pandas as pd
 import streamlit as st
@@ -8,7 +8,7 @@ from calorie_utils import clean_name, parse_class, summarize
 
 MODEL_PATH = Path(__file__).parent / "best.pt"
 DEFAULT_CONF = 0.15     # CONF_THRESHOLD chosen on the valid split in notebook section 8b
-LOW_CONF_FLAG = 0.40    # detections below this are flagged as uncertain
+LOW_CONF_FLAG = 0.30    # detections below this are flagged as uncertain
 
 st.set_page_config(page_title="Food Calorie Estimator", page_icon="🍛", layout="wide")
 
