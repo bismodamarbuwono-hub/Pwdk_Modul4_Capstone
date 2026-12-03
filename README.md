@@ -45,3 +45,5 @@ The final model was picked on valid and measured once on test.
 - mAP@0.5 and recall are above 80%, but mAP@0.5:0.95 is 0.56, below the 80% target.
 - Rare classes (e.g. Sayur sop) have very few test boxes, so their scores are noisy.
 - Every detection counts as one fixed portion, so the calorie value is an estimate.
+
+Streamlit Link: https://mkioz5b2wkcncypfep5uga.streamlit.app/
